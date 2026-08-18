@@ -1,0 +1,32 @@
+[
+  {
+    "id": "5beee086-3c98-44c0-806f-7c34c99e48a6",
+    "email": "out_1787041400102_pq1hf339un@test.dev",
+    "passwordHash": "$2b$10$oRZArswKveAxgoMtlPHwoeBfRxia.KbJ/9MBsBXRDAy2SgKhfpHJW",
+    "role": "user"
+  },
+  {
+    "id": "d3015608-7b20-4dbe-a5ef-5d1abb5600a0",
+    "email": "login_1787041400647_l5vu5bn4zco@test.dev",
+    "passwordHash": "$2b$10$Pn723aM7KGWYJdaaroxUSetE6.gHQ4mV8HVAxHkcdK8otrGSkO/UO",
+    "role": "user"
+  },
+  {
+    "id": "d4ba676e-3d2b-4a3b-a9e6-3cecceb3b4b6",
+    "email": "prof_1787041400884_kmls33ll5cb@test.dev",
+    "passwordHash": "$2b$10$g957b/.ZDvAODtceezhDQuAKWfL5X/vj0A2O9.H5A7cAWMFA8p6om",
+    "role": "user"
+  },
+  {
+    "id": "eb119e70-cbb1-41d4-a40a-930bb6b6d1f6",
+    "email": "reg_1787041400874_29xkjghnchy@test.dev",
+    "passwordHash": "$2b$10$wcJkOl3YGTt5ZjhiX5D2TeDh7NVDLFk.hZaHdjM8sTIPwoABwXsgG",
+    "role": "user"
+  },
+  {
+    "id": "9fadb1f3-11e3-4913-b615-4dae591e8d88",
+    "email": "deny_1787041400915_e2dslcwyg2u@test.dev",
+    "passwordHash": "$2b$10$F8hN8kF2.YMwomAWcF268.E/uQ6D.EP4CggQJtDTh45cwkyY0R.wu",
+    "role": "user"
+  }
+]
